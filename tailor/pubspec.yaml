@@ -1,0 +1,45 @@
+name: tailor
+description: Tailor Management System
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Dashboard Charts
+  fl_chart: ^0.66.2
+
+  # Theming
+  dynamic_color: ^1.6.6
+  google_fonts: ^6.2.1
+
+  # Database
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.0
+  path: ^1.9.0
+
+  # PDF BILL GENERATION
+  pdf: ^3.10.7
+  printing: ^5.12.0
+  path_provider: ^2.1.2
+
+  # Notifications
+  flutter_local_notifications: ^17.0.0
+
+  image_picker: ^1.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/app_icon.png
+    - assets/logo.png
+
